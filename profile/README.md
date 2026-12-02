@@ -15,7 +15,7 @@
 ![perfect: 404](https://img.shields.io/badge/perfect-404%20not%20found-FFB347)
 ![status: always learning](https://img.shields.io/badge/status-always%20learning-9AA3B5)
 
-<a href="https://svetozarskalper.io">svetozarskalper.io</a>
+<a href="https://svetozar-skalper-corporation.github.io"><b>🌐 Enter the club website</b></a> • <a href="https://svetozarskalper.io">svetozarskalper.io</a>
 
 <a href="#who">Who we are</a> •
 <a href="#stand-out">Why we stand out</a> •
@@ -82,8 +82,10 @@ Svetozar Skalper Corporation is a fictional corporation run by a very real crew.
 |:---:|---|---|
 | ⛓️ | **Blockchain** | full nodes, smart contracts, wallets, on-chain analytics |
 | 📈 | **Algorithmic trading** | strategies, backtests, order flow, execution, risk |
+| 🧮 | **Quant engineering** | order flow, market microstructure, execution math, latency |
 | 🛠️ | **Custom app development** | terminal UIs, web, mobile, desktop, internal tools |
 | 📊 | **Data science** | pipelines, models, dashboards, charts |
+| 🔬 | **Math & hard sciences** | math, physics, statistics, cryptography: the stuff under the stuff |
 | 🧠 | **LLMs** | agents, squads, RAG, MCP tools, evals |
 | ☁️ | **Cloud** | containers, Kubernetes, serverless, multi-region |
 | 🏗️ | **Infrastructure** | Ansible, Terraform / OpenTofu, Vault / OpenBao, observability |
@@ -92,6 +94,8 @@ Svetozar Skalper Corporation is a fictional corporation run by a very real crew.
 | 🔓 | **Pentesting** | web, API, cloud, containers, smart contracts |
 | 🏴‍☠️ | **Hacking** | CTFs, reverse engineering, OSINT, research |
 | ➕ | **…and more** | if it runs on electricity, someone here has tried to break it |
+
+**🤝 The stack we back:** Rust, Python, PowerShell, Microsoft, the Linux Foundation, GitHub and the open-source community, and LLMs, especially the uncensored ones. We use them, ship with them and give back; no affiliation implied.
 
 > [!WARNING]
 > **Authorized targets only.** Red teaming, pentesting and hacking happen on systems we own or with explicit written permission. Always. No exceptions, no "just checking".
@@ -140,11 +144,15 @@ Svetozar Skalper Corporation is a fictional corporation run by a very real crew.
 <div align="center">
   <a href="https://svetozarskalper.io"><img src="media/svetozar_skalper.png" alt="Svetozar Skalper Corporation" width="420" /></a>
 
-  **Svetozar Skalper Corporation** — fictional name, real work.
+  **Svetozar Skalper Corporation is a Sci-Fi VIP member.** Fictional name, real work.
 
   Want something built — or broken? Want in? No names required.
 
-  📡 <a href="mailto:neo@svetozarskalper.io"><b>neo@svetozarskalper.io</b></a>
+  📡 <a href="mailto:svetozar@svetozarskalper.io"><b>svetozar@svetozarskalper.io</b></a>
+
+  🌐 <a href="https://svetozar-skalper-corporation.github.io"><b>svetozar-skalper-corporation.github.io</b></a>
+
+  Never static. Always on the move. **Catch us if you can.** The Skalpers of Svetozar Street.
 
   <sub>The GIF above is rendered frame by frame from a real <a href="https://github.com/anomalyco/opentui">OpenTUI</a> program, then rasterized and encoded in Swift.</sub>
 </div>
