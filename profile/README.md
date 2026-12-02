@@ -107,8 +107,8 @@ Order by what you walked in with. Every drink is tested on us before it's poured
   <sub>The parrot works the bar. Whatever you order, it only ever shouts one word back.</sub>
 </div>
 
-<details>
-<summary><b>🌙 After hours</b> (open it, nobody's checking)</summary>
+<details open>
+<summary><b>🌙 After hours</b> (already open, nobody's checking)</summary>
 
 <br />
 
