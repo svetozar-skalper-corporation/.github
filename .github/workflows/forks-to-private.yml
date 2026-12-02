@@ -15,7 +15,8 @@ on:
         type: boolean
         default: false
 
-# The workflow's own GITHUB_TOKEN needs read access for checkout only.
+# The migration authenticates with the ORG_ADMIN_TOKEN secret; the workflow's
+# own GITHUB_TOKEN stays minimal (it is not used for the migration).
 permissions:
   contents: read
 
@@ -29,12 +30,11 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 60
     steps:
-      # persist-credentials: false so the read-only GITHUB_TOKEN extraheader
-      # cannot override ORG_ADMIN_TOKEN for git-over-https pushes.
-      - name: Checkout
-        uses: actions/checkout@v4
-        with:
-          persist-credentials: false
+      # This repository uses the SHA-256 object format. actions/checkout fetches
+      # by raw commit SHA, which GitHub cannot serve for SHA-256 repositories
+      # ("couldn't find remote ref"), so fetch by BRANCH reference instead.
+      - name: Checkout (by branch; SHA-256 object format)
+        run: git clone --depth=1 --branch "${GITHUB_REF_NAME}" "https://github.com/${GITHUB_REPOSITORY}.git" .
 
       # Resolve the two safety switches explicitly and export them to the job.
       #
