@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="The dancefloor: a holographic disco ball throwing neon beams">
+  <title>Dancefloor</title>
+  <defs>
+    <linearGradient id="holo" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3df2ff"/><stop offset=".38" stop-color="#8040ff"/><stop offset=".72" stop-color="#ff4fc0"/><stop offset="1" stop-color="#ffb347"/></linearGradient>
+    <radialGradient id="halo" cx=".5" cy=".42" r=".55"><stop offset="0" stop-color="#ff4fc0" stop-opacity=".45"/><stop offset="1" stop-color="#8040ff" stop-opacity="0"/></radialGradient>
+    <filter id="neon" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <style>.pulse{animation:pulse 6s ease-in-out infinite}@keyframes pulse{0%,100%{opacity:1}50%{opacity:.82}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+  <rect x="6" y="6" width="228" height="228" rx="28" fill="#0d0810"/>
+  <rect x="6" y="6" width="228" height="228" rx="28" fill="none" stroke="url(#holo)" stroke-opacity=".5" stroke-width="2"/>
+  <ellipse cx="120" cy="100" rx="102" ry="102" fill="url(#halo)"/>
+  <g class="pulse" filter="url(#neon)">
+    <g opacity=".5">
+      <path d="M120 100 L52 210 L92 210 Z" fill="#3df2ff"/>
+      <path d="M120 100 L148 210 L188 210 Z" fill="#ff4fc0"/>
+      <path d="M120 100 L100 210 L140 210 Z" fill="#8040ff"/>
+    </g>
+    <line x1="120" y1="28" x2="120" y2="74" stroke="#9aa3b5" stroke-width="2"/>
+    <circle cx="120" cy="100" r="30" fill="url(#holo)"/>
+    <g stroke="#0d0810" stroke-opacity=".5" stroke-width="1.4" fill="none">
+      <path d="M90 100 h60 M92 88 h56 M92 112 h56"/>
+      <path d="M120 70 v60 M108 74 q-8 26 0 52 M132 74 q8 26 0 52"/>
+    </g>
+  </g>
+</svg>

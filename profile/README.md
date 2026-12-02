@@ -118,6 +118,10 @@ Order by what you walked in with. Every drink is tested on us before it's poured
 - ☔ **Tonight's forecast:** heavy bitcoin showers after midnight. When it pours, throw one more. ₿
 - 💃 **Gorgeous company, full dancefloor, no last call.** Ask the parrot.
 
+| <a href="https://svetozar-skalper-corporation.io/#casino">🎰 Casino</a> | <a href="https://svetozar-skalper-corporation.io/#dancefloor">🪩 Dancefloor</a> | <a href="https://svetozar-skalper-corporation.io/#garden">🌱 Garden</a> | <a href="https://svetozar-skalper-corporation.io/#vault">💎 Vault</a> |
+|:---:|:---:|:---:|:---:|
+| <a href="https://svetozar-skalper-corporation.io/#casino"><img src="media/island/afterhours/casino.svg" width="150" alt="The casino" /></a> | <a href="https://svetozar-skalper-corporation.io/#dancefloor"><img src="media/island/afterhours/dancefloor.svg" width="150" alt="The dancefloor" /></a> | <a href="https://svetozar-skalper-corporation.io/#garden"><img src="media/island/afterhours/garden.svg" width="150" alt="The garden" /></a> | <a href="https://svetozar-skalper-corporation.io/#vault"><img src="media/island/afterhours/vault.svg" width="150" alt="The vault" /></a> |
+
 The rest of the house is inside, floor by floor: [the casino](https://svetozar-skalper-corporation.io/#casino), [the dancefloor](https://svetozar-skalper-corporation.io/#dancefloor), [the garden](https://svetozar-skalper-corporation.io/#garden) and [the vault](https://svetozar-skalper-corporation.io/#vault).
 
 </details>
