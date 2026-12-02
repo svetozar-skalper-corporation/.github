@@ -28,7 +28,7 @@
 </div>
 
 > [!NOTE]
-> **Svetozar Skalper is fictional. The work is not.**
+> **Svetozar Skalper Corporation is fictional. The work is not.**
 
 <img src="media/brand/divider.svg" alt="" width="100%" />
 
