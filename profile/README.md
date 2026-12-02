@@ -1,11 +1,16 @@
 <div align="center">
+  <a href="https://svetozar-skalper-corporation.io"><img src="media/island/hero-island.svg" alt="Svetozar Skalper Corporation: a cyber-mafia crew on a neon island at night, a holographic diamond rising over the ocean" width="100%" /></a>
+
   <a href="https://svetozar-skalper-corporation.io"><img src="media/street/sign.svg" alt="Svetozar Skalper Corporation, after dark on Svetozar Street" width="100%" /></a>
 
 **No guest list, no names, one door. The line moves fast if you bring a hard problem.**
 
+*The club sits on an island that isn't on any chart. You arrive by sea, you leave before dawn.*
+
 <a href="https://svetozar-skalper-corporation.io"><img src="media/street/enter.svg" alt="Enter the club at svetozar-skalper-corporation.io" width="340" /></a>
 
 ![street: Svetozar](https://img.shields.io/badge/street-Svetozar-3DF2FF)
+![island: off the map](https://img.shields.io/badge/island-off%20the%20map-8040FF)
 ![doors: open late](https://img.shields.io/badge/doors-open%20late-8040FF)
 ![ID: not checked](https://img.shields.io/badge/ID-not%20checked-FF4FC0)
 ![perfect: 404](https://img.shields.io/badge/perfect-404%20not%20found-FFB347)
@@ -176,6 +181,8 @@ server {
 ## <img src="media/street/h-back-door.svg" alt="💎 The back door" height="56" />
 
 <div align="center">
+  <img src="media/island/diamond-crest.svg" alt="Svetozar Skalper diamond crest" width="240" />
+
   <a href="https://svetozarskalper.io"><img src="media/svetozar_skalper.png" alt="Svetozar Skalper Corporation" width="380" /></a>
 
   **Svetozar Skalper Corporation is a Sci-Fi VIP member.**
@@ -186,3 +193,5 @@ server {
 
   <sub>By the time you read this, we've already moved. Catch us if you can.</sub>
 </div>
+
+<img src="media/island/island-skyline.svg" alt="The Svetozar Skalper island seen from the sea: a neon skyline, palms and a holographic diamond over dark water" width="100%" />
