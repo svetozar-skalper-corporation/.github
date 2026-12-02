@@ -190,7 +190,7 @@ The roster stays anonymous. These two are the exception — the founding crew, a
 | <img src="media/team/asim-gajic.webp" width="230" alt="Asim Gajić, the founding crew's grinning big-nosed character" /> | <img src="media/team/asame-gucevic.webp" width="230" alt="Asame Gučević, the founding crew's fanged wizard character" /> |
 |:---:|:---:|
 | **Asim Gajić** · Nº 001 · *The Grin* | **Asame Gučević** · Nº 002 · *The Wizard* |
-| *last seen grinning* · 🍄 💊 🍸 🎉 ✨ 🎧 💃 | *last seen scheming* · 🍄 💊 🍸 🎊 ✨ 🔮 🕺 |
+| *last seen grinning* · 🍄 🍸 🎉 ✨ 🎧 💃 | *last seen scheming* · 🍄 🍸 🎊 ✨ 🔮 🕺 |
 | **Superpower:** makes the impossible look scheduled | **Superpower:** debugs by vibe, fixes by proof |
 | **Weakness:** can't leave a working thing alone | **Weakness:** rewrites the whole thing at 3am |
 
