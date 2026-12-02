@@ -97,6 +97,12 @@ Svetozar Skalper Corporation is a fictional corporation run by a very real crew.
 
 **🤝 The stack we back:** Rust, Python, PowerShell, Microsoft, the Linux Foundation, GitHub and the open-source community, and LLMs, especially the uncensored ones. We use them, ship with them and give back; no affiliation implied.
 
+<div align="center">
+  <img src="media/liquidite-parrot.png" alt="The house parrot: a faceted crystal parrot in a gold chain raises one feather and shouts LI-QUI-DI-TÉ at a terminal where bitcoin candles rally" width="520" />
+
+  <sub>Meet the house parrot. It knows one word, and it's the only one that matters when the candles go vertical.</sub>
+</div>
+
 > [!WARNING]
 > **Authorized targets only.** Red teaming, pentesting and hacking happen on systems we own or with explicit written permission. Always. No exceptions, no "just checking".
 
