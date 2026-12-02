@@ -15,7 +15,7 @@
 ![perfect: 404](https://img.shields.io/badge/perfect-404%20not%20found-FFB347)
 ![status: always learning](https://img.shields.io/badge/status-always%20learning-9AA3B5)
 
-<a href="https://svetozar-skalper-corporation.github.io"><b>🌐 Enter the club website</b></a> • <a href="https://svetozarskalper.io">svetozarskalper.io</a>
+<a href="https://svetozar-skalper-corporation.io"><b>🌐 Enter the club: svetozar-skalper-corporation.io</b></a> • <a href="https://svetozarskalper.io">svetozarskalper.io</a>
 
 <a href="#who">Who we are</a> •
 <a href="#stand-out">Why we stand out</a> •
@@ -156,7 +156,7 @@ Svetozar Skalper Corporation is a fictional corporation run by a very real crew.
 
   📡 <a href="mailto:svetozar@svetozarskalper.io"><b>svetozar@svetozarskalper.io</b></a>
 
-  🌐 <a href="https://svetozar-skalper-corporation.github.io"><b>svetozar-skalper-corporation.github.io</b></a>
+  🌐 <a href="https://svetozar-skalper-corporation.io"><b>svetozar-skalper-corporation.io</b></a>
 
   Never static. Always on the move. **Catch us if you can.** The Skalpers of Svetozar Street.
 
