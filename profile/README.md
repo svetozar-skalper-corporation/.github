@@ -1,7 +1,5 @@
 <div align="center">
-  <a href="https://svetozar-skalper-corporation.io"><img src="media/island/hero-island.svg" alt="Svetozar Skalper Corporation: a cyber-mafia crew on a neon island at night, a holographic diamond rising over the ocean" width="100%" /></a>
-
-  <a href="https://svetozar-skalper-corporation.io"><img src="media/street/sign.svg" alt="Svetozar Skalper Corporation, after dark on Svetozar Street" width="100%" /></a>
+  <a href="https://svetozar-skalper-corporation.io"><img src="media/island/hero-island.svg" alt="Svetozar Skalper Corporation: a cyber-mafia crew on a neon island at night, a holographic diamond rising over the ocean, with the Svetozar Skalper Corporation wordmark" width="100%" /></a>
 
 **No guest list, no names, one door. The line moves fast if you bring a hard problem.**
 
