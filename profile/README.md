@@ -195,7 +195,7 @@ server {
 
   Knock twice. Bring a problem worth solving or a system worth breaking. Leave your name outside.
 
-  📡 <a href="mailto:svetozar@svetozarskalper.io"><b>svetozar@svetozarskalper.io</b></a> &nbsp;•&nbsp; 🌐 <a href="https://svetozar-skalper-corporation.io"><b>svetozar-skalper-corporation.io</b></a>
+  📡 <a href="mailto:svetozar@svetozar-skalper-corporation.io"><b>svetozar@svetozar-skalper-corporation.io</b></a> &nbsp;•&nbsp; 🌐 <a href="https://svetozar-skalper-corporation.io"><b>svetozar-skalper-corporation.io</b></a>
 
   <sub>By the time you read this, we've already moved. Catch us if you can.</sub>
 </div>
