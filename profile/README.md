@@ -1,164 +1,188 @@
 <div align="center">
-  <img src="media/svetozar-skalper-corporation.gif" alt="Svetozar Skalper Corporation: an anonymous ssh handshake, the four member classes of the club, trading signals mined into a blockchain, data becoming models, apps and cloud, a red-team path closed by a shield, the build-ship-break-fix loop and an honest learning curve, ending on the diamond" width="100%" />
+  <a href="https://svetozar-skalper-corporation.io"><img src="media/street/sign.svg" alt="Svetozar Skalper Corporation, after dark on Svetozar Street" width="100%" /></a>
 
-  <img src="media/brand/watermark.svg" width="100%" alt="" />
+**No guest list, no names, one door. The line moves fast if you bring a hard problem.**
 
-  <img src="media/brand/title.svg" alt="Svetozar Skalper Corporation" width="900" />
+<a href="https://svetozar-skalper-corporation.io"><img src="media/street/enter.svg" alt="Enter the club at svetozar-skalper-corporation.io" width="340" /></a>
 
-**A VIP club of wizards, nerds, life lovers and dumb asses.**
-
-**We build what moves money, minds and machines — then we try to break it before anyone else can.**
-
-![members: anonymous](https://img.shields.io/badge/members-anonymous-3DF2FF)
-![faces: not required](https://img.shields.io/badge/faces-not%20required-8040FF)
-![languages: too many](https://img.shields.io/badge/languages-too%20many-FF4FC0)
+![street: Svetozar](https://img.shields.io/badge/street-Svetozar-3DF2FF)
+![doors: open late](https://img.shields.io/badge/doors-open%20late-8040FF)
+![ID: not checked](https://img.shields.io/badge/ID-not%20checked-FF4FC0)
 ![perfect: 404](https://img.shields.io/badge/perfect-404%20not%20found-FFB347)
 ![status: always learning](https://img.shields.io/badge/status-always%20learning-9AA3B5)
 
-<a href="https://svetozar-skalper-corporation.io"><b>🌐 Enter the club: svetozar-skalper-corporation.io</b></a> • <a href="https://svetozarskalper.io">svetozarskalper.io</a>
-
-<a href="#who">Who we are</a> •
-<a href="#stand-out">Why we stand out</a> •
-<a href="#value">Our value</a> •
-<a href="#arsenal">The arsenal</a> •
-<a href="#learning">Not perfect</a> •
-<a href="#rules">Club rules</a> •
-<a href="#contact">Contact</a>
+<a href="#queue">The queue</a> •
+<a href="#scan">The scan</a> •
+<a href="#bar">The bar</a> •
+<a href="#alley">The alley</a> •
+<a href="#door-policy">Door policy</a> •
+<a href="#back-door">The back door</a>
 
 </div>
 
 > [!NOTE]
 > **Svetozar Skalper Corporation is fictional. The work is not.**
 
-<img src="media/brand/divider.svg" alt="" width="100%" />
-
-<a id="who"></a>
-
-## <img src="media/brand/h-who.svg" alt="🕶️ Who we are" height="56" />
-
-Svetozar Skalper Corporation is a fictional corporation run by a very real crew. Behind the name sit wizards, nerds, life lovers and dumb asses who write code in more languages than we'd admit in a job interview. We work across **blockchain, algorithmic trading, custom app development, data science, LLMs, cloud, infrastructure, security, red teaming, pentesting, hacking** — and whatever turns up next.
-
-**We like anonymity.** Not to hide from the work, but so the work speaks first. No faces, no résumés, no personal brands — one name on the door: *Svetozar Skalper*. That's how our spirit lives.
-
-| | Class | Superpower | Known weakness |
-|:---:|---|---|---|
-| 🧙 | **Wizards** | casts code that shouldn't work | explains it in runes |
-| 🤓 | **Nerds** | reads RFCs for fun | reads RFCs at parties |
-| 🍷 | **Life lovers** | ships it, then dances | dances, then ships it |
-| 🫠 | **Dumb asses** | asks the question nobody asked | presses the red button. Twice. |
-
-> **Dumb asses are founding members, not a punchline.** The "stupid" question is the one that finds the bug everybody else walked past.
-
-<a id="stand-out"></a>
-
-## <img src="media/brand/h-stand-out.svg" alt="⚡ Why we stand out" height="56" />
-
-- 🔁 **One crew, the whole loop.** The same people design it, build it, ship it, attack it and fix it. No handoff where context goes to die, no blind spot between "dev" and "security".
-- 🗡️ **We break our own work first.** The red-team mindset runs through every build, so the hole gets found by us — not by your users, and not by someone worse.
-- 💸 **Money-grade and adversary-grade.** We write code that moves value (chains, wallets, trading engines) and code that survives people trying to steal it. Same bar for both.
-- 🧠 **AI-native, human-gated.** LLM agents, squads and tools are part of how we work every day, and every consequential step still waits for a human decision.
-- 🌐 **Polyglot by default.** The problem picks the language, not the other way round. We stopped counting.
-- 🕶️ **Anonymous, not unaccountable.** We sign with the work: tests, audits, reproducible builds and reports that say exactly what we found.
-
-<a id="value"></a>
-
-## <img src="media/brand/h-value.svg" alt="🎯 Our value" height="56" />
-
-| You bring | You leave with |
-|---|---|
-| 📝 An idea on a napkin | A working app — terminal, web, mobile or desktop — shipped and hardened |
-| 📈 A trading thesis | A strategy that's backtested, risk-limited and wired to execution |
-| ⛓️ A chain, a token or a protocol | Nodes, contracts, wallets and on-chain analytics, attacked before mainnet |
-| 🗄️ A pile of data | Pipelines, models and charts that tell the truth |
-| 🤖 An LLM idea | Agents and tools with guardrails, approval gates and evaluation |
-| ☁️ A cloud setup that scares you | Infrastructure as code you can read, reproduce and sleep through |
-| 🏰 A network you trust | A red-team report that tells you why you shouldn't — and exactly how to fix it |
-
-<a id="arsenal"></a>
-
-## <img src="media/brand/h-arsenal.svg" alt="🧰 The arsenal" height="56" />
-
-| | Domain | What it looks like |
-|:---:|---|---|
-| ⛓️ | **Blockchain** | full nodes, smart contracts, wallets, on-chain analytics |
-| 📈 | **Algorithmic trading** | strategies, backtests, order flow, execution, risk |
-| 🧮 | **Quant engineering** | order flow, market microstructure, execution math, latency |
-| 🛠️ | **Custom app development** | terminal UIs, web, mobile, desktop, internal tools |
-| 📊 | **Data science** | pipelines, models, dashboards, charts |
-| 🔬 | **Math & hard sciences** | math, physics, statistics, cryptography: the stuff under the stuff |
-| 🧠 | **LLMs** | agents, squads, RAG, MCP tools, evals |
-| ☁️ | **Cloud** | containers, Kubernetes, serverless, multi-region |
-| 🏗️ | **Infrastructure** | Ansible, Terraform / OpenTofu, Vault / OpenBao, observability |
-| 🛡️ | **Security** | hardening, audits, threat modeling, secrets hygiene |
-| 🗡️ | **Red teaming** | adversary emulation, end to end |
-| 🔓 | **Pentesting** | web, API, cloud, containers, smart contracts |
-| 🏴‍☠️ | **Hacking** | CTFs, reverse engineering, OSINT, research |
-| ➕ | **…and more** | if it runs on electricity, someone here has tried to break it |
-
-**🤝 The stack we back:** Rust, Python, PowerShell, Microsoft, the Linux Foundation, GitHub and the open-source community, and LLMs, especially the uncensored ones. We use them, ship with them and give back; no affiliation implied.
-
 <div align="center">
-  <img src="media/liquidite-parrot.png" alt="The house parrot: a faceted crystal parrot in a gold chain raises one feather and shouts LI-QUI-DI-TÉ at a terminal where bitcoin candles rally" width="520" />
+  <img src="media/svetozar-skalper-corporation.gif" alt="Street cam footage: an anonymous handshake, four kinds of regulars, trading signals mined into a blockchain, data becoming models, apps and cloud, a red-team path closed by a shield, the build-ship-break-fix loop and an honest learning curve, ending on the diamond" width="100%" />
 
-  <sub>Meet the house parrot. It knows one word, and it's the only one that matters when the candles go vertical.</sub>
+  <sub>📹 Street cam, last night. Every frame is drawn by an <a href="https://github.com/anomalyco/opentui">OpenTUI</a> program and stitched into a GIF with Swift.</sub>
 </div>
 
-> [!WARNING]
-> **Authorized targets only.** Red teaming, pentesting and hacking happen on systems we own or with explicit written permission. Always. No exceptions, no "just checking".
+<a id="queue"></a>
 
-<a id="learning"></a>
+## <img src="media/street/h-queue.svg" alt="🕶️ The queue" height="56" />
 
-## <img src="media/brand/h-learning.svg" alt="🌱 Not perfect, always learning" height="56" />
+Stand in line outside long enough and you hear who's going in.
 
-**We're not perfect.** We've shipped bugs with total confidence, misread specs, trusted inputs we shouldn't have and broken things that were working fine. We're not proud of the mistakes. We're proud of what we do next.
+> 🧙 **Wizard, third in line:** "The bouncer's certificate expires Thursday. I'll tell him after."
+>
+> 🤓 **Nerd, reading the fire code:** "Capacity is 180. Counting the bots by the bar, we're at 212."
+>
+> 🍷 **Life lover, already dancing:** "Nobody said we can't deploy from the dancefloor."
+>
+> 🫠 **Dumb ass, at the front:** "Why is there a rope? …No, really. Why is there a rope?"
 
-```diff
-- "it works on my machine"
-+ wrote the test first
-- "nobody will ever click that"
-+ somebody clicked that. added the guard.
-- trusted the input
-+ never trusted the input again
-- "we know this stack"
-+ read the changelog. found three new ways it breaks.
+The last one is how we found the bug in the rope. Every regular answers to the same name on the street, so the work gets judged before the person does. Behind it is one crew that builds in blockchain, trading, apps, data, AI, cloud and infrastructure, then turns around and attacks what it built.
+
+<a id="scan"></a>
+
+## <img src="media/street/h-scan.svg" alt="📡 The scan" height="56" />
+
+We pointed a scanner at our own street. Every open port is something we do for real.
+
+```console
+$ nmap -sV svetozar.street
+Nmap scan report for svetozar.street (10.13.37.1)
+Host is up (0.0042s latency). Also seen in three other cities.
+
+PORT      STATE     SERVICE        VERSION
+22/tcp    open      ssh            anonymous handshake, keys stay in the pocket
+443/tcp   open      https          apps: terminal, web, mobile, desktop
+4096/tcp  open      opencode       agent squads, MCP tools, evals, human approval gates
+5432/tcp  open      postgresql     data: ETL, feature stores, forecasts, plots without spin
+6443/tcp  open      kube-apiserver cloud: clusters, functions, regions that fail over
+8200/tcp  open      vault          infra and security: Terraform/OpenTofu, Vault/OpenBao, hardening
+8333/tcp  open      bitcoin        blockchain: nodes we run, contracts we audit, wallets, chain forensics
+8888/tcp  open      jupyter        quant engineering, math and hard sciences
+9878/tcp  open      fix            algo trading: tape reading, smart routing, position sizing
+11434/tcp open      ollama         LLMs, local and uncensored, no leash
+31337/tcp open      elite          red teaming, pentesting, CTFs, reverse engineering
+1/tcp     filtered  perfection     never seen it open
+Service Info: Langs: Rust, Python, PowerShell; Backers: Microsoft, Linux Foundation, GitHub, open source
+
+1 service unrecognized: whatever we pick up next.
+Nmap done: 1 IP address (1 host up) scanned in 0.42 seconds
 ```
 
-- 🧪 **Every bug becomes a test.** It only gets to surprise us once.
-- 🔁 **Every attack becomes a defense.** What the red team finds, the build team fixes, and both write it down.
-- 🧘 **Blameless postmortems.** We fix the system, not the person.
-- 🏴‍☠️ **Curiosity on schedule.** CTFs, papers, forks and side quests are where the next real skill comes from.
-- 🙋 **Ask the dumb question.** Out loud. Early.
+The squads on port 4096 run on [**OpenCode Central**](https://github.com/svetozar-skalper-corporation/opencode-venice-central), our open-source agent setup for OpenCode.
 
-<a id="rules"></a>
+> [!CAUTION]
+> **We only scan our own street.** Anyone else's street needs the owner's signature on paper first. Every attack we run, from a pentest to a full red-team campaign, has a signed scope behind it.
 
-## <img src="media/brand/h-rules.svg" alt="📜 Club rules" height="56" />
+<a id="bar"></a>
 
-1. **Ship it. Break it. Fix it. Repeat.**
-2. **Ask the dumb question** — dumb asses are founding members.
-3. **Leave no trace** — except good code.
-4. **Authorized targets only.**
-5. **Anonymous, not unaccountable** — the work carries the signature.
-6. **Take the work seriously, never ourselves.**
-7. **Life is short, the backlog isn't** — go live a little.
+## <img src="media/street/h-bar.svg" alt="🍸 The bar" height="56" />
 
----
+Order by what you walked in with. Every drink is tested on us before it's poured for you.
 
-<a id="contact"></a>
-
-## <img src="media/brand/h-powered.svg" alt="💎 Powered by" height="56" />
+| | Cocktail | You pour in | You walk out with |
+|:---:|---|---|---|
+| 🍸 | **Napkin Negroni** | an idea on a napkin | a shipped, hardened app: terminal, web, mobile or desktop |
+| 🥃 | **Sharpe Spritz** | a trading thesis | a strategy that is backtested, risk-limited and wired to execution |
+| ⛓️ | **Merkle Mule** | a chain, a token or a protocol | nodes, contracts, wallets and analytics, attacked before mainnet |
+| 🧪 | **Pipeline Punch** | a pile of data | clean pipelines, models that generalize, dashboards that don't lie |
+| 🤖 | **Prompt Injection** *(shot)* | an LLM idea | agents and tools with guardrails, approval gates and evaluations |
+| ☁️ | **Cloud Nine Collins** | a cloud setup that scares you | infrastructure as code you can read, rebuild and sleep through |
+| 🩸 | **Red Team Mary** | a network you trust | a report on why you shouldn't, and exactly how to fix it |
 
 <div align="center">
-  <a href="https://svetozarskalper.io"><img src="media/svetozar_skalper.png" alt="Svetozar Skalper Corporation" width="420" /></a>
+  <img src="media/liquidite-parrot.png" alt="The house parrot: a faceted crystal parrot in a gold chain raises one feather and shouts LI-QUI-DI-TÉ at a terminal where bitcoin candles rally" width="460" />
 
-  **Svetozar Skalper Corporation is a Sci-Fi VIP member.** Fictional name, real work.
+  <sub>The parrot works the bar. Whatever you order, it only ever shouts one word back.</sub>
+</div>
 
-  Want something built — or broken? Want in? No names required.
+<details>
+<summary><b>🌙 After hours</b> (open it, nobody's checking)</summary>
 
-  📡 <a href="mailto:svetozar@svetozarskalper.io"><b>svetozar@svetozarskalper.io</b></a>
+<br />
 
-  🌐 <a href="https://svetozar-skalper-corporation.io"><b>svetozar-skalper-corporation.io</b></a>
+- 🎛️ **145 BPM until sunrise.** Psytrance is the house sound, and the bassline reviews the code.
+- 🍄 **Networks grow underground.** We back psychedelics for growing new neural pathways. 🍄🕸️🧠🌈
+- 🎲 **Odds are just math.** We bet the way we trade: sized, logged and provably fair.
+- ☔ **Tonight's forecast:** heavy bitcoin showers after midnight. When it pours, throw one more. ₿
+- 💃 **Gorgeous company, full dancefloor, no last call.** Ask the parrot.
 
-  Never static. Always on the move. **Catch us if you can.** The Skalpers of Svetozar Street.
+The rest of the house is inside, floor by floor: [the casino](https://svetozar-skalper-corporation.io/#casino), [the dancefloor](https://svetozar-skalper-corporation.io/#dancefloor), [the garden](https://svetozar-skalper-corporation.io/#garden) and [the vault](https://svetozar-skalper-corporation.io/#vault).
 
-  <sub>The GIF above is rendered frame by frame from a real <a href="https://github.com/anomalyco/opentui">OpenTUI</a> program, then rasterized and encoded in Swift.</sub>
+</details>
+
+<a id="alley"></a>
+
+## <img src="media/street/h-alley.svg" alt="🌱 The alley" height="56" />
+
+Every club loses things in the alley out back. We keep a lost and found, so we only lose each thing once.
+
+| | Lost | Found |
+|:---:|---|---|
+| 🧠 | the urge to look smart in meetings | the dumb question, asked out loud, early |
+| 🌙 | a weekend to one missing character | a linter that runs before we do |
+| 🐛 | a bug's element of surprise | the test that pins it down for good |
+| 🗝️ | a secret in a commit (someone else's, we swear) | secret scanning on every push we make |
+| 🕶️ | our ego, in a 3 a.m. code review | a better design and a second reviewer |
+| 🧭 | certainty that we know the stack | release notes, read before every upgrade |
+
+Nobody gets blamed in the alley. When something breaks, we change the process, write down what happened and go back inside.
+
+<a id="door-policy"></a>
+
+## <img src="media/street/h-door-policy.svg" alt="📜 Door policy" height="56" />
+
+The bouncer doesn't check a list. It runs this config.
+
+```nginx
+server {
+    listen      443 ssl;
+    server_name svetozar.street;
+
+    # names stay on the street; the work signs for us
+    proxy_hide_header X-Real-Name;
+    add_header X-Signed-By "Svetozar Skalper" always;
+
+    # every question gets in, the dumb ones first
+    location /questions { allow all; }
+
+    # targets are ours, or yours in writing
+    location /targets { auth_request /written-permission; }
+
+    # we leave nothing behind but good code
+    access_log off;
+
+    # when it breaks, we fix it and ship it again
+    error_page 500 502 503 504 = /fix-it-and-ship;
+
+    # serious about the work, never about ourselves
+    limit_req zone=ego burst=0;
+
+    # the backlog keeps; the night doesn't
+    location /backlog { expires 30d; }
+
+    location / { return 301 https://svetozar-skalper-corporation.io; }
+}
+```
+
+<a id="back-door"></a>
+
+## <img src="media/street/h-back-door.svg" alt="💎 The back door" height="56" />
+
+<div align="center">
+  <a href="https://svetozarskalper.io"><img src="media/svetozar_skalper.png" alt="Svetozar Skalper Corporation" width="380" /></a>
+
+  **Svetozar Skalper Corporation is a Sci-Fi VIP member.**
+
+  Knock twice. Bring a problem worth solving or a system worth breaking. Leave your name outside.
+
+  📡 <a href="mailto:svetozar@svetozarskalper.io"><b>svetozar@svetozarskalper.io</b></a> &nbsp;•&nbsp; 🌐 <a href="https://svetozar-skalper-corporation.io"><b>svetozar-skalper-corporation.io</b></a>
+
+  <sub>By the time you read this, we've already moved. Catch us if you can.</sub>
 </div>
