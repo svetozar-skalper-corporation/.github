@@ -85,6 +85,8 @@ The squads on port 4096 run on [**OpenCode Central**](https://github.com/svetoza
 > [!CAUTION]
 > **We only scan our own street.** Anyone else's street needs the owner's signature on paper first. Every attack we run, from a pentest to a full red-team campaign, has a signed scope behind it.
 
+<img src="media/island/beach-club.svg" alt="A neon beach at dusk: palms leaning over turquoise water, a striped umbrella, a surfboard and a holographic diamond sun" width="100%" />
+
 <a id="bar"></a>
 
 ## <img src="media/street/h-bar.svg" alt="🍸 The bar" height="56" />
@@ -179,6 +181,8 @@ server {
     location / { return 301 https://svetozar-skalper-corporation.io; }
 }
 ```
+
+<img src="media/island/palm-divider.svg" alt="A palm-frond divider around the Svetozar diamond" width="100%" />
 
 <a id="back-door"></a>
 
