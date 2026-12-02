@@ -78,7 +78,7 @@ Service Info: Langs: Rust, Python, PowerShell; Backers: Microsoft, Linux Foundat
 Nmap done: 1 IP address (1 host up) scanned in 0.42 seconds
 ```
 
-The squads on port 4096 run on [**opencode-venice-central**](https://github.com/svetozar-skalper-corporation/opencode-venice-central), our open-source agent setup for OpenCode.
+The squads on port 4096 run on [**opencode-venice-central**](https://github.com/svetozar-skalper-corporation/opencode-venice-central) — our open-source agent setup for OpenCode, where routing, permissions and gates are code, and an agent that gets blocked stops and tells you instead of quietly working around the denial.
 
 > [!CAUTION]
 > **We only scan our own street.** Anyone else's street needs the owner's signature on paper first. Every attack we run, from a pentest to a full red-team campaign, has a signed scope behind it.
