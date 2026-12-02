@@ -64,7 +64,7 @@ Host is up (0.0042s latency). Also seen in three other cities.
 PORT      STATE     SERVICE        VERSION
 22/tcp    open      ssh            anonymous handshake, keys stay in the pocket
 443/tcp   open      https          apps: terminal, web, mobile, desktop
-4096/tcp  open      opencode       agent squads, MCP tools, evals, human approval gates
+4096/tcp  open      opencode-venice-central   agent squads, MCP tools, evals, human approval gates
 5432/tcp  open      postgresql     data: ETL, feature stores, forecasts, plots without spin
 6443/tcp  open      kube-apiserver cloud: clusters, functions, regions that fail over
 8200/tcp  open      vault          infra and security: Terraform/OpenTofu, Vault/OpenBao, hardening
@@ -80,7 +80,7 @@ Service Info: Langs: Rust, Python, PowerShell; Backers: Microsoft, Linux Foundat
 Nmap done: 1 IP address (1 host up) scanned in 0.42 seconds
 ```
 
-The squads on port 4096 run on [**OpenCode Central**](https://github.com/svetozar-skalper-corporation/opencode-venice-central), our open-source agent setup for OpenCode.
+The squads on port 4096 run on [**opencode-venice-central**](https://github.com/svetozar-skalper-corporation/opencode-venice-central), our open-source agent setup for OpenCode.
 
 > [!CAUTION]
 > **We only scan our own street.** Anyone else's street needs the owner's signature on paper first. Every attack we run, from a pentest to a full red-team campaign, has a signed scope behind it.
