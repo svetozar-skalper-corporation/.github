@@ -56,7 +56,7 @@ DRY_RUN="${DRY_RUN:-1}"
 DESTRUCTIVE="${DESTRUCTIVE:-0}"
 # Fork names to leave untouched (never copied, never deleted). Comma- or
 # space-separated. The scheduled run leaves these forks in place.
-IGNORE_FORKS="${IGNORE_FORKS:-api-docs awesome-ai-agents awesome-opencode}"
+IGNORE_FORKS="${IGNORE_FORKS:-api-docs awesome-ai-agents opencode}"
 REPORT_FILE="${REPORT_FILE:-report.md}"
 
 MIGRATED=0
