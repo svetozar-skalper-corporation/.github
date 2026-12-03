@@ -54,6 +54,9 @@ ORG="${ORG:-svetozar-skalper-corporation}"
 PERSONAL="${PERSONAL:-svetozar-skalper}"
 DRY_RUN="${DRY_RUN:-1}"
 DESTRUCTIVE="${DESTRUCTIVE:-0}"
+# Fork names to leave untouched (never copied, never deleted). Comma- or
+# space-separated. The scheduled run leaves these forks in place.
+IGNORE_FORKS="${IGNORE_FORKS:-api-docs awesome-ai-agents awesome-opencode}"
 REPORT_FILE="${REPORT_FILE:-report.md}"
 
 MIGRATED=0
@@ -64,6 +67,7 @@ COLLISION=0
 REFUSED=0
 ERRORS=0
 PLANNED=0
+IGNORED=0
 
 # ---------------------------------------------------------------------------
 # Helpers.
@@ -73,6 +77,15 @@ is_true() {
         1|true|True|TRUE|yes|Yes|YES|on|On|ON) return 0 ;;
         *) return 1 ;;
     esac
+}
+
+# is_ignored NAME -> success when NAME is listed in IGNORE_FORKS.
+is_ignored() {
+    local name="$1" item
+    for item in ${IGNORE_FORKS//,/ }; do
+        [ "$item" = "$name" ] && return 0
+    done
+    return 1
 }
 
 report_line() {
@@ -111,6 +124,7 @@ report_line "- org: \`${ORG}\`"
 report_line "- personal: \`${PERSONAL}\`"
 report_line "- dry_run: \`${DRY_RUN}\`"
 report_line "- destructive: \`${DESTRUCTIVE}\`"
+report_line "- ignore_forks: \`${IGNORE_FORKS}\`"
 report_line ""
 
 # ---------------------------------------------------------------------------
@@ -311,6 +325,12 @@ while IFS= read -r gname; do
     [ -n "$gname" ] || continue
     target="${ORG}/${gname}"
 
+    if is_ignored "$gname"; then
+        report_line "IGNORED: ${gname} (listed in IGNORE_FORKS); left untouched"
+        IGNORED=$((IGNORED + 1))
+        continue
+    fi
+
     group_count="$(awk -F'\t' -v n="$gname" '$1==n{c++} END{print c+0}' "$POOL_FILE")"
     members="$(awk -F'\t' -v n="$gname" '$1==n{print $2"\t"$3}' "$POOL_FILE")"
     member_nwos="$(awk -F'\t' -v n="$gname" '$1==n{print $2}' "$POOL_FILE")"
@@ -462,6 +482,7 @@ report_line "- MIGRATED: ${MIGRATED}"
 report_line "- DEDUPED: ${DEDUPED}"
 report_line "- PREPARED: ${PREPARED}"
 report_line "- SKIPPED: ${SKIPPED}"
+report_line "- IGNORED: ${IGNORED}"
 report_line "- COLLISION: ${COLLISION}"
 report_line "- REFUSED: ${REFUSED}"
 report_line "- ERROR: ${ERRORS}"
@@ -469,7 +490,7 @@ if is_true "$DRY_RUN"; then
     report_line "- PLANNED (dry run): ${PLANNED}"
 fi
 
-printf 'forks-to-private: migrated=%s deduped=%s prepared=%s skipped=%s collision=%s refused=%s errors=%s planned=%s (report: %s)\n' \
-    "$MIGRATED" "$DEDUPED" "$PREPARED" "$SKIPPED" "$COLLISION" "$REFUSED" "$ERRORS" "$PLANNED" "$REPORT_FILE"
+printf 'forks-to-private: migrated=%s deduped=%s prepared=%s ignored=%s skipped=%s collision=%s refused=%s errors=%s planned=%s (report: %s)\n' \
+    "$MIGRATED" "$DEDUPED" "$PREPARED" "$IGNORED" "$SKIPPED" "$COLLISION" "$REFUSED" "$ERRORS" "$PLANNED" "$REPORT_FILE"
 
 exit 0
