@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="The garden: a holographic mushroom under a palm frond and a neon rainbow">
+  <title>The garden</title>
+  <defs>
+    <linearGradient id="holo" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3df2ff"/><stop offset=".38" stop-color="#8040ff"/><stop offset=".72" stop-color="#ff4fc0"/><stop offset="1" stop-color="#ffb347"/></linearGradient>
+    <radialGradient id="halo" cx=".5" cy=".55" r=".55"><stop offset="0" stop-color="#3df2ff" stop-opacity=".4"/><stop offset="1" stop-color="#8040ff" stop-opacity="0"/></radialGradient>
+    <filter id="neon" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <style>.pulse{animation:pulse 8s ease-in-out infinite}@keyframes pulse{0%,100%{opacity:1}50%{opacity:.85}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+  <rect x="6" y="6" width="228" height="228" rx="28" fill="#0d0810"/>
+  <rect x="6" y="6" width="228" height="228" rx="28" fill="none" stroke="url(#holo)" stroke-opacity=".5" stroke-width="2"/>
+  <ellipse cx="120" cy="140" rx="102" ry="102" fill="url(#halo)"/>
+  <g class="pulse" filter="url(#neon)">
+    <path d="M40 196 A80 80 0 0 1 200 196" fill="none" stroke="url(#holo)" stroke-width="6" opacity=".45"/>
+    <path d="M56 108 q34 -46 96 -52" fill="none" stroke="url(#holo)" stroke-width="3" opacity=".7"/>
+    <g fill="url(#holo)" opacity=".85">
+      <path d="M56 108 q14 -18 26 -20 q-8 14 -22 24 Z"/>
+      <path d="M70 96 q14 -18 26 -20 q-8 14 -22 24 Z"/>
+      <path d="M86 86 q14 -18 26 -20 q-8 14 -22 24 Z"/>
+    </g>
+    <rect x="112" y="150" width="18" height="46" rx="9" fill="#160f2c" stroke="url(#holo)" stroke-width="2"/>
+    <path d="M76 154 a44 32 0 0 1 88 0 Z" fill="url(#holo)"/>
+    <g fill="#0d0810" opacity=".55">
+      <circle cx="100" cy="142" r="5"/><circle cx="122" cy="134" r="6"/><circle cx="144" cy="144" r="5"/><circle cx="132" cy="150" r="3.5"/>
+    </g>
+  </g>
+</svg>

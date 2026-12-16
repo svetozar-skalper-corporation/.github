@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="The casino: a holo poker chip with a spade">
+  <title>Casino</title>
+  <defs>
+    <linearGradient id="holo" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3df2ff"/><stop offset=".38" stop-color="#8040ff"/><stop offset=".72" stop-color="#ff4fc0"/><stop offset="1" stop-color="#ffb347"/></linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffe9a8"/><stop offset=".5" stop-color="#ffb347"/><stop offset="1" stop-color="#b5771f"/></linearGradient>
+    <radialGradient id="halo" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#8040ff" stop-opacity=".45"/><stop offset="1" stop-color="#8040ff" stop-opacity="0"/></radialGradient>
+    <filter id="neon" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <style>.pulse{animation:pulse 7s ease-in-out infinite}@keyframes pulse{0%,100%{opacity:1}50%{opacity:.85}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+  <rect x="6" y="6" width="228" height="228" rx="28" fill="#0d0810"/>
+  <rect x="6" y="6" width="228" height="228" rx="28" fill="none" stroke="url(#holo)" stroke-opacity=".5" stroke-width="2"/>
+  <ellipse cx="120" cy="120" rx="102" ry="102" fill="url(#halo)"/>
+  <g class="pulse" filter="url(#neon)">
+    <circle cx="120" cy="120" r="60" fill="#160f2c" stroke="url(#gold)" stroke-width="10" stroke-dasharray="11 9"/>
+    <circle cx="120" cy="120" r="40" fill="none" stroke="url(#holo)" stroke-width="3"/>
+    <path d="M120 88 C102 108 88 117 88 133 a15 15 0 0 0 26 10 l-4 13 h20 l-4 -13 a15 15 0 0 0 26 -10 C152 117 138 108 120 88 Z" fill="url(#holo)"/>
+  </g>
+</svg>

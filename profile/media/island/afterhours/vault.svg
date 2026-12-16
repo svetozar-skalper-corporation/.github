@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="The vault: a gold vault door holding a holographic diamond">
+  <title>The vault</title>
+  <defs>
+    <linearGradient id="holo" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3df2ff"/><stop offset=".38" stop-color="#8040ff"/><stop offset=".72" stop-color="#ff4fc0"/><stop offset="1" stop-color="#ffb347"/></linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffe9a8"/><stop offset=".5" stop-color="#ffb347"/><stop offset="1" stop-color="#b5771f"/></linearGradient>
+    <radialGradient id="halo" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#8040ff" stop-opacity=".45"/><stop offset="1" stop-color="#8040ff" stop-opacity="0"/></radialGradient>
+    <filter id="neon" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <style>.pulse{animation:pulse 9s ease-in-out infinite}@keyframes pulse{0%,100%{opacity:1}50%{opacity:.85}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+  <rect x="6" y="6" width="228" height="228" rx="28" fill="#0d0810"/>
+  <rect x="6" y="6" width="228" height="228" rx="28" fill="none" stroke="url(#holo)" stroke-opacity=".5" stroke-width="2"/>
+  <ellipse cx="120" cy="120" rx="102" ry="102" fill="url(#halo)"/>
+  <g class="pulse" filter="url(#neon)">
+    <circle cx="120" cy="120" r="66" fill="#160f2c" stroke="url(#gold)" stroke-width="9"/>
+    <circle cx="120" cy="120" r="50" fill="none" stroke="url(#holo)" stroke-width="3"/>
+    <g stroke="url(#holo)" stroke-width="3" stroke-linecap="round">
+      <line x1="120" y1="70" x2="120" y2="92"/><line x1="120" y1="148" x2="120" y2="170"/>
+      <line x1="70" y1="120" x2="92" y2="120"/><line x1="148" y1="120" x2="170" y2="120"/>
+    </g>
+    <circle cx="120" cy="120" r="20" fill="none" stroke="url(#gold)" stroke-width="4"/>
+    <g transform="translate(120 120) scale(.11)">
+      <path d="M-96,-124 L96,-124 L152,-30 L0,186 L-152,-30 Z" fill="url(#holo)" stroke="#0d0810" stroke-width="10"/>
+      <g stroke="#0d0810" stroke-opacity=".5" stroke-width="8" fill="none">
+        <path d="M-96,-124 L-56,-62 L56,-62 L96,-124"/><path d="M-152,-30 L152,-30"/><path d="M-152,-30 L0,186 M152,-30 L0,186"/>
+      </g>
+    </g>
+  </g>
+</svg>

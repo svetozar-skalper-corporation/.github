@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 340" role="img" aria-label="The Svetozar Skalper island seen from the sea: a neon skyline, palms and a holographic diamond over dark water">
+  <title>Svetozar Skalper Corporation — the island, from the sea</title>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0d0810"/>
+      <stop offset=".5" stop-color="#1b1030"/>
+      <stop offset="1" stop-color="#3a1f5c"/>
+    </linearGradient>
+    <linearGradient id="holo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3df2ff"/>
+      <stop offset=".38" stop-color="#8040ff"/>
+      <stop offset=".72" stop-color="#ff4fc0"/>
+      <stop offset="1" stop-color="#ffb347"/>
+    </linearGradient>
+    <linearGradient id="ocean" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#241a45"/>
+      <stop offset=".4" stop-color="#120b24"/>
+      <stop offset="1" stop-color="#070410"/>
+    </linearGradient>
+    <radialGradient id="halo" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#8040ff" stop-opacity=".5"/>
+      <stop offset="1" stop-color="#8040ff" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="win" width="11" height="13" patternUnits="userSpaceOnUse">
+      <rect x="3" y="3" width="4" height="5" fill="#3df2ff" opacity=".55"/>
+    </pattern>
+    <linearGradient id="vign" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0d0810" stop-opacity=".9"/>
+      <stop offset=".3" stop-color="#0d0810" stop-opacity="0"/>
+      <stop offset=".8" stop-color="#0d0810" stop-opacity="0"/>
+      <stop offset="1" stop-color="#0d0810" stop-opacity=".95"/>
+    </linearGradient>
+    <filter id="neon" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="soft"><feGaussianBlur stdDeviation="2"/></filter>
+    <path id="city" d="M240 240 L240 150 L286 150 L286 240 Z M300 240 L300 120 L334 120 L334 240 Z M350 240 L350 170 L410 170 L410 240 Z M430 240 L430 100 L470 100 L470 240 Z M490 240 L490 150 L560 150 L560 240 Z M580 240 L580 130 L616 130 L616 240 Z M640 240 L640 175 L720 175 L720 240 Z M740 240 L740 110 L784 110 L784 240 Z M800 240 L800 160 L866 160 L866 240 Z M890 240 L890 140 L930 140 L930 240 Z"/>
+  </defs>
+
+  <style>
+    .pulse { animation: pulse 8s ease-in-out infinite; }
+    @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: .85; } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+
+  <rect width="1200" height="340" fill="url(#sky)"/>
+
+  <g fill="#e7ecff" opacity=".7">
+    <circle cx="150" cy="40" r="1.3"/><circle cx="320" cy="72" r="1"/><circle cx="520" cy="36" r="1.1"/>
+    <circle cx="700" cy="60" r="1"/><circle cx="880" cy="42" r="1.2"/><circle cx="1040" cy="80" r="1"/>
+    <circle cx="240" cy="96" r=".9"/><circle cx="960" cy="110" r=".9"/><circle cx="600" cy="24" r=".9"/>
+  </g>
+
+  <ellipse cx="600" cy="122" rx="330" ry="112" fill="url(#halo)"/>
+
+  <!-- diamond over the island -->
+  <g class="pulse" transform="translate(600 62) scale(.35)" filter="url(#neon)">
+    <path d="M-96,-124 L96,-124 L152,-30 L0,186 L-152,-30 Z" fill="url(#holo)" stroke="#0d0810" stroke-width="5"/>
+    <g stroke="#0d0810" stroke-opacity=".5" stroke-width="4" fill="none">
+      <path d="M-96,-124 L-56,-62 L56,-62 L96,-124"/><path d="M-152,-30 L152,-30"/>
+      <path d="M-56,-62 L0,-30 L56,-62"/><path d="M-152,-30 L0,186 M152,-30 L0,186 M0,-30 L0,186"/>
+    </g>
+    <g fill="#ffffff" opacity=".2">
+      <path d="M-96,-124 L-56,-62 L-152,-30 Z"/><path d="M-56,-62 L0,-30 L0,186 L-152,-30 Z" opacity=".45"/>
+    </g>
+  </g>
+
+  <!-- skyline -->
+  <g>
+    <use href="#city" xlink:href="#city" fill="#140d26"/>
+    <use href="#city" xlink:href="#city" fill="url(#win)"/>
+    <g fill="#ff4fc0" opacity=".6">
+      <rect x="300" y="120" width="34" height="3"/><rect x="740" y="110" width="44" height="3"/>
+      <rect x="890" y="140" width="40" height="3"/>
+    </g>
+    <g fill="#ffb347" opacity=".5">
+      <rect x="430" y="100" width="40" height="3"/><rect x="580" y="130" width="36" height="3"/>
+    </g>
+  </g>
+
+  <!-- palms -->
+  <g transform="translate(120 240)" fill="#07040e">
+    <path d="M-6,0 C-14,-52 -15,-104 -5,-150 L8,-150 C10,-104 8,-52 7,0 Z"/>
+    <g transform="translate(2 -150)">
+      <path d="M0,0 C34,-22 78,-25 112,-8 C78,0 38,5 0,6 Z"/>
+      <path d="M0,0 C34,-22 78,-25 112,-8 C78,0 38,5 0,6 Z" transform="rotate(-42)"/>
+      <path d="M0,0 C34,-22 78,-25 112,-8 C78,0 38,5 0,6 Z" transform="rotate(-82)"/>
+      <path d="M0,0 C34,-22 78,-25 112,-8 C78,0 38,5 0,6 Z" transform="scale(-1 1)"/>
+      <path d="M0,0 C34,-22 78,-25 112,-8 C78,0 38,5 0,6 Z" transform="scale(-1 1) rotate(-42)"/>
+      <path d="M0,0 C34,-22 78,-25 112,-8 C78,0 38,5 0,6 Z" transform="scale(-1 1) rotate(-82)"/>
+    </g>
+  </g>
+  <g transform="translate(1080 240) scale(-1 1)" fill="#07040e">
+    <path d="M-6,0 C-14,-52 -15,-104 -5,-150 L8,-150 C10,-104 8,-52 7,0 Z"/>
+    <g transform="translate(2 -150)">
+      <path d="M0,0 C34,-22 78,-25 112,-8 C78,0 38,5 0,6 Z"/>
+      <path d="M0,0 C34,-22 78,-25 112,-8 C78,0 38,5 0,6 Z" transform="rotate(-42)"/>
+      <path d="M0,0 C34,-22 78,-25 112,-8 C78,0 38,5 0,6 Z" transform="rotate(-82)"/>
+      <path d="M0,0 C34,-22 78,-25 112,-8 C78,0 38,5 0,6 Z" transform="scale(-1 1)"/>
+      <path d="M0,0 C34,-22 78,-25 112,-8 C78,0 38,5 0,6 Z" transform="scale(-1 1) rotate(-42)"/>
+      <path d="M0,0 C34,-22 78,-25 112,-8 C78,0 38,5 0,6 Z" transform="scale(-1 1) rotate(-82)"/>
+    </g>
+  </g>
+
+  <!-- water -->
+  <rect y="240" width="1200" height="100" fill="url(#ocean)"/>
+  <ellipse cx="600" cy="244" rx="300" ry="16" fill="#3df2ff" opacity=".14" filter="url(#soft)"/>
+  <g opacity=".5" filter="url(#soft)">
+    <rect x="570" y="246" width="60" height="90" fill="#3df2ff" opacity=".18"/>
+    <g fill="#9fe9ff" opacity=".5">
+      <rect x="470" y="262" width="260" height="2.5" rx="1.25"/>
+      <rect x="520" y="286" width="160" height="2.5" rx="1.25"/>
+      <rect x="430" y="312" width="340" height="2.5" rx="1.25"/>
+    </g>
+    <g fill="#ff9fe0" opacity=".4">
+      <rect x="200" y="276" width="180" height="2" rx="1"/>
+      <rect x="840" y="300" width="220" height="2" rx="1"/>
+    </g>
+  </g>
+
+  <!-- a yacht, lit -->
+  <g transform="translate(300 300)" filter="url(#neon)">
+    <path d="M-40,0 L40,0 L26,14 L-26,14 Z" fill="#0a0614" stroke="#3df2ff" stroke-opacity=".6" stroke-width="2"/>
+    <rect x="-2" y="-46" width="3" height="46" fill="#3df2ff" opacity=".8"/>
+    <path d="M1,-44 L26,-6 L1,-6 Z" fill="#ff4fc0" opacity=".5"/>
+  </g>
+
+  <rect width="1200" height="340" fill="url(#vign)"/>
+</svg>
